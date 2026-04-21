@@ -1,25 +1,27 @@
+
+
 body {
  text-align: center;
   
   font-family: 'Great Vibes', cursive;
 
 color:#87bd8b;
- 
+ font-size: 25px;
 background-image: url("fondo3.jpg");
 
 }
 
 .crear {
-box-shadow: 0 0 20px rgb(0, 224, 30);
+box-shadow: 0 0 20px #2E8B57;
 
   padding: 20px;
   border-radius: 25px;
   width: 250px;
-  height: 100px;
+    height: auto;
   margin: auto;
   text-align: center;
 
-    background-color:  #036435;
+    background-color:  #14502d;
 }
 
 .particles {
@@ -38,7 +40,7 @@ box-shadow: 0 0 20px rgb(0, 224, 30);
   animation: fall linear infinite;
 }
 
-/* Animación */
+/* ///////////////////////////////////////Animación////////////////////////////////////////////// */
 
 @keyframes fall {
   0% {
@@ -76,19 +78,22 @@ box-shadow: 0 0 20px rgb(0, 224, 30);
 
 /*¨///////////////////////////////BOTONESSSSS///////////////////////////////////////////////////*/
 button{
-    font-size: 80px;
+    font-family: 'Great Vibes', cursive;
+    font-size: 67px;
     margin-left:auto ;
-    margin-top:200px;
-   height: 150px;
-   width: 300px;
-  border-radius: 25px;
+    margin-top:100px;
+   height: auto;
+   width: auto;
+  border-radius: 50px;
  
  border: 0px;
- color: #87bd8b;
- text-shadow: 0 0 20px #00ff11;
-    background-color:#036435;
+ color: #294b2b;
+ text-shadow: 0 0 20px #2E8B57;
+    background-color:#4CAF50;
     box-shadow: 0 0 20px rgb(0, 253, 0);
 }
+
+/*¨///////////////////////////////FOTOS Y VIDEOS///////////////////////////////////////////////////*/
 .videoo{
 margin-block-end: auto;
    height: 250px;
@@ -149,3 +154,4 @@ margin-block-end: auto;
     background-color:#036435;
     box-shadow: 0 0 20px rgb(0, 253, 0);
 }
+/*¨///////////////////////////////////////////////////////////////////////////////////////////////*/
